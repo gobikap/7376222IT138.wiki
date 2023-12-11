@@ -3,8 +3,9 @@
 **Hello Everyone...**
 **I am Gobika P from IT department. In the first day's class, I have done the following steps:**
           
-          1. Installed the GitHub and node.js application.
-          2. Executed the commands like node -v, and npm -v. 
+          **1. Installed the GitHub and node.js application.**
+          **2. Executed the commands like node -v, and npm -v. **
+          **3. The commands are executed in 1_node.js**
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/47e6a902-0f22-40ec-9561-7c7ae54cc3d2)
 
@@ -17,7 +18,10 @@
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/999f079f-d13d-43f0-94a0-c363bf7d5daa)
 
+Here, I have executed the following commands:
 
+        1. ng version(The version will be displayed
+        2. ng new 7376222iIT138
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/e1423b6c-021d-4969-a5f5-fc2775a53676)
 
