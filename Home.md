@@ -47,6 +47,8 @@
 **In the second day's class, I downloaded and installed the MongoDB server**
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/b0129338-288a-4bab-8431-33e738681048)
+        
+![image](https://github.com/gobikap/7376222IT138/assets/153416254/34fac3a0-c93e-44b3-b651-d274887ffe3b)
 
 **Executed the following commands:**
 
@@ -55,11 +57,8 @@
         2. db.first_collection_7376222IT138.insertOne({name:"Gobika P",Reg_number:"7376222IT138"});
 
         3. db.first_collection_7376222IT138.find();
-        
-![image](https://github.com/gobikap/7376222IT138/assets/153416254/34fac3a0-c93e-44b3-b651-d274887ffe3b)
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/0ad61e9d-9643-4706-8859-fc6a124ed793)
-
 
 **The output of the program:**
 
