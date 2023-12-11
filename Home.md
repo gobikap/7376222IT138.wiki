@@ -18,10 +18,10 @@
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/999f079f-d13d-43f0-94a0-c363bf7d5daa)
 
-Here, I have executed the following commands:
+**Here, I have executed the following commands:**
 
-        1. ng version(The version will be displayed
-        2. ng new 7376222iIT138
+       ** 1. ng version(The version will be displayed**
+        **2. ng new 7376222IT138**
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/e1423b6c-021d-4969-a5f5-fc2775a53676)
 
@@ -29,34 +29,40 @@ Here, I have executed the following commands:
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/57e8ac81-90d8-43d5-9fe4-bc6b97a4bc13)
 
-Output
+**And the Output will be**
+
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/bd3cb1e1-c6f2-4de3-969f-76d9d0a61474)
 
 
-Created the rest api
+**Created the rest api with Name and Roll.No**
+
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/95684f82-dcbe-4878-9669-100379125e8a)
 
-output
+**Here, the output is **
+
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/dbbd2d57-9ab1-458f-90df-bef1f430aea6)
+
+
 
 **In the second day's class, I downloaded and installed the MongoDB server**
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/b0129338-288a-4bab-8431-33e738681048)
 
-Executed the following commands:
+**Executed the following commands:**
 
-        * db.createCollection("first_collection_7376222IT138");
+        1. db.createCollection("first_collection_7376222IT138");
 
-        *db.first_collection_7376222IT138.insertOne({name:"Gobika P",Reg_number:"7376222IT138"});
+        2. db.first_collection_7376222IT138.insertOne({name:"Gobika P",Reg_number:"7376222IT138"});
 
-        *db.first_collection_7376222IT138.find();
+        3. db.first_collection_7376222IT138.find();
         
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/34fac3a0-c93e-44b3-b651-d274887ffe3b)
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/0ad61e9d-9643-4706-8859-fc6a124ed793)
 
 
-The output of the program:
+**The output of the program:**
+
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/932199fd-96ea-4579-86f6-235ea272f1c5)
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/d7fc2f4b-8823-4692-8802-e67ba62af3fe)
