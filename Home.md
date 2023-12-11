@@ -77,13 +77,14 @@
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/0139a440-ab03-4654-a92d-ca396461ed2a)
 
+I executed the command(localhost:8080)
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/8abece1b-43c6-4f90-bedc-92f634ade62b)
 
-![image](https://github.com/gobikap/7376222IT138/assets/153416254/31ef637c-d34f-4e90-8773-7829b3737ef4)
-
 
 **I have executed the command(localhost:8080/api/tutorials) in the workspace in Postman. **
+
+![image](https://github.com/gobikap/7376222IT138/assets/153416254/31ef637c-d34f-4e90-8773-7829b3737ef4)
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/fe9bb00b-0956-4f8f-a139-a52ba520427a)
 
