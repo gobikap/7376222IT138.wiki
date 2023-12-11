@@ -73,16 +73,18 @@
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/71d08b91-10fe-46a0-9480-8d864aabde92)
 
+**Executed the command (npm install express Mongoose cors --save**
+
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/0d691915-89e8-4d3d-aea6-bf26f6e7516b)
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/0139a440-ab03-4654-a92d-ca396461ed2a)
 
-I executed the command(localhost:8080)
+**I executed the command(localhost:8080)**
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/8abece1b-43c6-4f90-bedc-92f634ade62b)
 
 
-**I have executed the command(localhost:8080/api/tutorials) in the workspace in Postman. **
+****I have executed the command(localhost:8080/api/tutorials) in the workspace in Postman. ****
 
 ![image](https://github.com/gobikap/7376222IT138/assets/153416254/31ef637c-d34f-4e90-8773-7829b3737ef4)
 
